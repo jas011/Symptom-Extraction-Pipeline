@@ -1,0 +1,687 @@
+disease,extracted_symptoms
+Atrial fibrillation,"palpitations, pain, chest_pain, zziness, fatigue, lightheadedness, to_exercise, shortness_of_breath, weakness, symptoms"
+Hyperhidrosis,"sweating, anxious, stressed, awake"
+Bartholins cyst,"lump, mass, tender, abscess"
+Infant reflux,"rita, symptoms"
+Hidradenitis suppurativa,"lump, painful_lump, skin_bumps, sweat, sores, sore, pus, symptoms, excess_weight, thin"
+HIV/AIDS,[]
+Acute myelogenous leukemia,"fever, pain, tired, paleness, shortness_of_breath"
+Guillain-Barre syndrome,"tingling, weakness, symptoms, paralysis, pins_and_needles_feeling, unsteady_walk, not_being_able_to_walk_or_climb_stairs, double_vision, inability_to_move_the_eyes, pain, amplike, trouble_breathing"
+Acute kidney injury,"shortness_of_breath, swelling, fatigue, confusion, fogginess, nausea, pain, weakness, irregular_heartbeat, ching, loss_of_appetite, pressure, chest_pain, seizures, coma, symptoms"
+Acute lymphocytic leukemia,"bleeding, pain, fever, nosebleeds, lump, swollen, swollen_lymph_nodes, shortness_of_breath, weakness, fatigue"
+Radiation sickness,"of_radiation, symptoms"
+ARDS,"shortness_of_breath, labor, rapid_breathing, cough, discomfort, confusion, fatigue"
+Acute sinusitis,"cus, runny_nose, nasal_congestion, breathe, pain, tenderness, swelling, pressure, headache, aching, sense_of, cough, breath, fatigue, fever"
+Autoimmune epilepsy,"fever, seizures, seizure, change, loss_of_awareness, change_in_awareness, shake, feeling, nausea, muscle_contractions, memory_loss, trouble_with_thinking, behavior_changes, involuntary_movements, clumsy_movements"
+Alcohol use disorder,"symptoms, signs_and_symptoms, craving, withdrawal_symptoms, nausea, sweating, shaking, alcohol_intoxication, bad_effects, behavior_problems, mental_changes, blackout, don_t_remember_events, alcohol_withdrawal, halluc, restlessness, palpitations"
+Nicotine dependence,"nicotine_withdrawal_symptoms, mood_related_symptoms, withdrawal, craving, rita, ble, trouble_focusing, con, sti, pation"
+Mesenteric lymphadenitis,"pain, tenderness, fever, enlarged, symptoms, diarrhea, nausea, vomiting"
+Attention-deficit/hyperactivity disorder (ADHD) in children,"not_paying_attention, hyperactive, impulsive, not_pay_attention, symptoms, ina, trouble_focusing, active, too_active, too_much_energy, disruptive_behavior, imp, ulsive, of_behavior, inattentive_symptoms, ulsive_symptoms"
+Adult attention-deficit/hyperactivity disorder (ADHD),"symptoms, impulsiveness, restlessness, impatience, mood_swings, outbursts_of_anger, ganization, problems, frustration_tolerance, hot_temper, trouble, stress"
+Frozen shoulder,"movement, pain, stiff"
+Childhood schizophrenia,"hallucinations, impaired_ability_to_function, symptoms, ning, remission_of_symptoms"
+Benign adrenal tumors,"symptoms, weight_gain, depressed_mood, fatigue, weakness, cramping, palpitations, sweating, tremors, headache"
+Autoimmune encephalitis,"headache, fever, panic, changes_in_behavior, hallucinations, delusions, trouble_organizing_thoughts, trouble_with_memory, movements, seizures, changes_in_consciousness, sleep, conscious"
+Acute flaccid myelitis (AFM),"weak, body_temperature_changes, blood_pressure_instability"
+Dry macular degeneration,"symptoms, pain, bent, blur, recognizing_faces, blurry_spot, blind_spot, changes_in_your_vision, leak, in_vision, vision_loss"
+"Macular degeneration, wet","visual_distortion, bent, blur, recognizing_faces, blurry_spot, blind_spot, blindness"
+Myelofibrosis,"symptoms, tired, weak, shortness_of_breath, pain, fullness, wake, covered_in_sweat, fever, full, small"
+Alcoholic hepatitis,"yellowing, loss_of_appetite, nausea, vomiting, tenderness, fatigue, weakness, mal, nourished, hungry, fluid_buildup, confused, toxins"
+Churg-Strauss syndrome,"symptoms, complications"
+Hay fever,"run, runny_nose, neezing, cough, chy, fatigue, poor_sleep"
+Dust mite allergy,"allergy_symptoms, inflammation"
+Egg allergy,[allergy_symptoms]
+Food allergy,"allergic_reaction_to, reaction, allergy_symptoms, symptoms, tingling, itching, hive, ching, zema, swelling, dia, nausea, vomiting, nasal_congestion, trouble_breathing, lightheadedness, fainting"
+Latex allergy,"symptoms, allergy_symptoms, hale, reaction"
+Milk allergy,[symptoms]
+Mold allergy,"symptoms, allergies, tis, mold_allergy_symptoms"
+Nickel allergy,"allergic_reaction, allergy_signs, symptoms"
+Peanut allergy,"allergic_response, allergy_signs, symptoms, hive, redness, swelling, ching, tingling, dia, nausea, vomiting, tightening, shortness_of_breath, heezing, runny_nose"
+Penicillin allergy,"signs, allergy_signs_and_symptoms"
+Pet allergy,"allergy_signs, symptoms, inflammation"
+Shellfish allergy,"allergy_symptoms, hives, chy, irritated, nasal_stuffiness, swelling, heezing, trouble_breathing, cough, choking, tight_feeling, dia, nausea, vomiting, lightheadedness, fainting"
+Wheat allergy,"signs_and_symptoms, allergy_signs, symptoms"
+Hair loss,"signs_and_loss, thin, to_recede, hair_loss_pattern, rec, eding, hairline, bald_spots, lose_hair, painful, hair_falls_out, loosening_of_hair, hair_thinning, full_body, scaling, ringworm, broken, red, swelling, ing"
+Amyotrophic lateral sclerosis (ALS),"symptoms, weakness, trip, ping, falling, clumsiness, trouble_swallowing, amps, itching, thinking, behavioral_changes, weaker, pain"
+Dry socket,"pain, loss_of_part, blood_clot, bad_breath, foul_odor, taste"
+Atypical genitalia,"lump, testicles, micropenis"
+Lazy eye (amblyopia),[]
+Chagas disease,[symptoms]
+Transient global amnesia,"unable_to_create_new_memories, remember_the, mpt, symptoms, inability_to_create_new_memories"
+Amnesia,"new_information, memories, memory_loss, attention_span, cognitive_problems"
+Amyloidosis,"fatigue, weakness, shortness_of_breath, pain, swelling, consti, pation"
+Aplastic anemia,[symptoms]
+Thalassemia,[symptoms]
+Iron deficiency anemia,"signs_and_symptoms, symptoms"
+Sickle cell anemia,"pain, cells, pain_crises, pain_crisis"
+Vitamin deficiency anemia,[]
+Abdominal aortic aneurysm,"symptoms, rupture, pain, back_pain"
+Brain aneurysm,"ysms, headache, pain, symptoms"
+Popliteal artery aneurysm,"symptoms, pain, swelling"
+Thoracic aortic aneurysm,"symptoms, pain, back_pain, cough, scratchy, shortness_of_breath, tenderness, tear, trouble_breathing, loss_of_consciousness, trouble_swallowing"
+Vasculitis,"fever, headache, fatigue, weight_loss, aches, pains, pain, blood, ringing, hearing_loss, itch, burn, double_vision, numbness, weakness, swell, harden, shortness_of_breath, cough, red_spots, lump, sores"
+Angina,"pain, discomfort, chest_pain, fullness, pressure, zziness, fatigue, nausea, shortness_of_breath, sweating, symptoms"
+Castleman disease,"signs_or, symptoms, enlarged, and_symptoms"
+Broken ankle,[]
+Sprained ankle,"tenderness, swelling, uising, restricted_range_of_motion, instability, sensation"
+Tongue-tie (ankyloglossia),[trouble_sticking_out_the]
+Anorexia nervosa,[look_very_thin]
+ACL injury,"pop, popping, pain, inability_to_continue_activity, swelling, loss_of_range_of_motion, instability, giving_way"
+Anterior vaginal prolapse (cystocele),"symptoms, fullness, pressure, bulge, problems"
+Pseudomembranous colitis,[]
+Generalized anxiety disorder,"symptoms, uncertainty, indecisi, veness, fear, the_wrong_decision, worry, inability_to_relax, feeling, blank, physical_signs, fatigue, trouble, muscle_pain, twitchy, nervousness, startled, sweating, diarrhea, ble, ritability, worries, anxious, physical_symptoms, distress, perfectionist, lack_confidence, stomachaches, physical_complaints, depressed, rita, mental_health_concerns, suicidal_thoughts"
+Social anxiety disorder (social phobia),"shyness, discomfort, outgoing, fear, anxious, physical_symptoms, trembling, shaky_voice, embarrassment, attention, flaws, anxiety_about, physical_signs, symptoms, blushing, palpitations, sweating, upset, nausea, trouble_catching_your_breath, zziness, lightheadedness, mind, gone_blank, better"
+Coarctation of the aorta,"narrowed, symptoms, healthy, narrowing, shortness_of_breath, sweating, ritability, pain, chest_pain, headache, weakness, amps, cold_feet"
+Aortic valve regurgitation,"symptoms, condition, shortness_of_breath, tired, irregular_heartbeat, lightheadedness, fainting, pain, discomfort, tightness, palpitations, swollen"
+Auditory processing disorder,[]
+Primary progressive aphasia,[symptoms]
+Canker sore,[sores]
+Broken heart syndrome,"symptoms, pain, chest_pain, shortness_of_breath"
+Antiphospholipid syndrome,[]
+Viral hemorrhagic fevers,"symptoms, tired, weakness, feeling, unwell, ache, nausea, vomiting, diarrhea"
+Broken arm,"snap, cracking_sound, swelling, uising, bent, inability_to_turn_your_arm"
+Chiari malformation,[symptoms]
+Heart arrhythmia,"symptoms, irregular_heartbeat, palpitations, pain, chest_pain, shortness_of_breath, anxiety, tired, lightheadedness, dizziness, sweating, fainting"
+Giant cell arteritis,"pain, tenderness, sub, open_your_mouth_wide, fever, fatigue, weight_loss, vision_loss, stiffness"
+Takayasus arteritis,[]
+Thumb arthritis,"pain, stiffness, tenderness, of_motion, enlarged, bony_appearance"
+Osteoarthritis,[]
+Gout,"pain, joint_pain, discomfort, inflammation, redness, swollen, of_motion, not_be_able_to_move_your_joints_normally"
+Septic arthritis,"discomfort, swollen, fever, signs_and_symptoms, pain, swelling"
+Juvenile idiopathic arthritis,"pain, limp, joint_pain, swelling, stiffness, ier, fever, swollen, rash, swollen_lymph_nodes, symptoms, flare_up"
+Psoriatic arthritis,"symptoms, swollen"
+Reactive arthritis,[]
+Rheumatoid arthritis,"stiffness, tired, fever, not_wanting_to, symptoms, swelling, pain, bend_out_of_shape, shift_out_of_place"
+Atrial septal defect (ASD),"symptoms, shortness_of_breath, tired, swelling, palpitations"
+Autism spectrum disorder,"withdrawn, aggressive, lose_the, symptoms, trouble, high_intelligence, able_to_function"
+Avascular necrosis (osteonecrosis),"symptoms, hurt, pain, affected"
+Childhood asthma,"asthma_symptoms, cough, congestion, heezing, symptoms"
+Exercise-induced asthma,[]
+Occupational asthma,"symptoms, heezing, cough, shortness_of_breath, tightness, chest_tightness, runny_nose, nasal_congestion, chy, watery_eyes"
+Atrial tachycardia,"palpitations, pounding, fluttering_feelings, pain, chest_pain, fainting, lightheadedness, dizziness, shortness_of_breath, sweating, weakness, fatigue, nausea, symptoms, ritability"
+Arteriosclerosis / atherosclerosis,"symptoms, clerosis_symptoms, pain, chest_pain, numbness, weakness, trouble, loss_of_vision, ooping_muscles, ische, attack"
+Atrioventricular canal defect,[]
+Vaginal atrophy,[]
+Reactive attachment disorder,[signs_and_symptoms]
+Bird flu (avian influenza),"symptoms, infected, fever, problems_breathing, upset, vomiting, breathing_problems"
+Atrioventricular nodal reentry tachycardia (AVNRT),"palpitations, symptoms, pounding_feeling, tightness, pain, chest_tightness, zziness, lightheadedness, shortness_of_breath, sweating, weakness, fatigue, fainting, changes_in_skin, fast"
+Folliculitis,[]
+Mitral valve prolapse,"leaking, symptoms"
+Airplane ear,[]
+Body dysmorphic disorder,"flaw_in_appearance, defect_in_your_appearance, ugly, deformed, reassurance, perfectionist_tendencies, thoughts, repetitive_behaviors, distress, focus, thinning, baldness, too, beliefs_about, perceived_flaws, convinced, disruption_in"
+Behcet disease,"sore, sores, ulcers, growth, scars, irritation, red, pain, blurred_vision, symptoms, swelling, redness, bulge, narrowed, blocked, dia, rrhea, bleeding, poor_balance"
+Geographic tongue,"sores, pain, burning_feeling, symptoms"
+Benign paroxysmal positional vertigo (BPPV),"zziness, sense, spinning, moving, loss_of_balance, steadiness, nausea, vomiting, recur, change_in_head_position, feel, out_of_balance"
+IgA nephropathy (Berger disease),"symptoms, health_effects, red_blood_cells, sore, sore_throat, foamy_urine, leaking, pain, swelling, weakness, fatigue, rash, chy, upset, vomiting, appetite, confusion"
+Cholangiocarcinoma (bile duct cancer),"yellowing, whites_of, eyes, chy, fatigue, pain, abdominal_pain, losing_weight, fever, night_sweats"
+Alcohol poisoning,"confusion, vomiting, seizures, gap, trouble_staying_conscious, awake"
+Acne,"pus, lump, pus_filled"
+Bladder stones,"problems, rita, and_symptoms"
+Urinary incontinence,"stress_incontinence, nee, urge_to, loss_of_urine, urge_incontinence, over, ibbling_of, functional_incontinence"
+Cystitis,"symptoms, pain, burning_feeling, cloudy, discomfort, feeling, pressure, fever"
+Interstitial cystitis,"symptoms, symptom_free_periods"
+Blastocystis hominis,[]
+Ureteral obstruction,"signs_or_symptoms, pain"
+Burning mouth syndrome,"aldi, feeling, dry_mouth, thirst, taste_changes, loss_of_taste, numbness, discomfort, symptoms, burning_feeling, physical_changes"
+Sweating and body odor,[]
+Osteomyelitis,"warmth, tenderness, pain, fatigue, fever, symptoms, weakened_immune_systems"
+Fecal incontinence,"able_to_control, stool, diarrhea, urge, ceis, urge_to_pass, able_to_control_the_urge, to_feel, leakage_of"
+Intestinal obstruction,[]
+Benign prostatic hyperplasia (BPH),"trouble, dribbling, symptoms, able_to, enlarged"
+Sick sinus syndrome,"symptoms, and_sinus"
+Brain AVM (arteriovenous malformation),"symptoms, hem, age, seizures, headache, pain, weakness, numbness, paralysis, vision_loss, trouble_speaking, confusion, not_being_able_to_understand_others, damage"
+Pediatric brain tumors,"headache, irritable_than_usual, nausea, vomiting, vision, squints_or_covers_one_eye, confusion, ritability, problems, behavior_changes, seizure, trouble_walking, trouble_swallowing, weakness, ooping_on_one, loss_of_sensation"
+Inflammatory breast cancer,"aviness, swelling, warmth, dim, tenderness, pain, aching, enlarged, symptoms"
+Male breast cancer,"lump, thick, ening, changes, bleeding"
+Mastitis,"symptoms, tenderness, warmth, swelling, thick, lump, pain, burning_feeling, red, feeling, ill, fever"
+Subconjunctival hemorrhage (broken blood vessel in eye),"patch, pain, discomfort, scratchy_feeling"
+Hip fracture,[]
+Burns,"burn_symptoms, pain, redness, swelling, listers, scarring"
+Meralgia paresthetica,"pain, feeling, numbness"
+Knee bursitis,"inflammation, tender, swollen, pain, rest, symptoms, irritation"
+Corns and calluses,"tenderness, pain, aky, swollen"
+Carcinoma of unknown primary,"cough, tired, fever, losing_weight, nausea, vomiting, pain, swelling, swollen, swollen_lymph_nodes"
+Anal cancer,"bleeding, pain, mass, growth, itching"
+Basal cell carcinoma,"growth, sore"
+Bladder cancer,"signs, symptoms, frequent_urination, painful_urination, pain, back_pain"
+Bone cancer,"pain, swelling, tenderness, weakened, tired, losing_weight"
+Breast cancer,"lump, thick, ened, flattened, dim, crust, aking"
+Carcinoid tumors,"signs_or, symptoms"
+Cervical cancer,"symptoms, bleeding, foul, pain"
+Chronic lymphocytic leukemia,"symptoms, fatigue, fever, pain, enlarged, night_sweats, weight_loss"
+Chronic myelogenous leukemia,"symptoms, pain, full, small, fatigue, fever, weight_loss, loss_of_appetite, fullness, sweating, blurry_vision"
+Colon cancer,"symptoms, diarrhea, consti, pation, bleeding, discomfort, pain, empty, weakness, fatigue, losing_weight"
+Endometrial cancer,"bleeding, pain"
+Esophageal cancer,"symptoms, swallowing, pain, pressure, burning, chest_pain, cough, hoarseness, weight_loss, indigestion, heartburn"
+Eye melanoma,"symptoms, flashes_of_light, specks_of_dust, change_in_the_shape, poor_vision, blurry_vision, being_able_to_see"
+Floor of the mouth cancer,"pain, sore, trouble_moving_the_tongue, loose_teeth, weight_loss, ear_pain, swelling, hurt"
+Gallbladder cancer,"symptoms, mass, losing_weight, yellowing, undice"
+Stomach cancer,"trouble_swallowing, pain, full, small, hungry, heartburn, indigestion, nausea, vomiting, losing_weight, tired, symptoms, ind, igestion, lump, yellowing, whites, swollen"
+Hairy cell leukemia,"symptoms, fullness, fatigue, weakness, losing_weight"
+Hodgkin lymphoma (Hodgkin disease),"swelling, fever, tired, night_sweats, weight_loss, chy"
+Hurthle cell cancer,"signs_and_symptoms, lar, gement"
+Kidney cancer,"symptoms, loss_of_appetite, pain, fatigue, weight_loss"
+Leukemia,"fever, chill, losing_weight, swollen, enlarged, swollen_lymph_nodes, pain, tenderness"
+Liver cancer,"signs_and_symptoms, signs, symptoms, losing_weight, loss_of_appetite, pain, abdominal_pain, nausea, vomiting, weakness, fatigue, swelling, disco, loration"
+Lung cancer,"symptoms, cough, pain, chest_pain, hoarseness, shortness_of_breath, heezing, headache, losing_weight, loss_of_appetite, swelling"
+Merkel cell carcinoma,"growth, bump"
+Mesothelioma,"symptoms, pain, chest_pain, cough, shortness_of_breath, lump, fatigue, weight_loss, swelling, nausea, trouble, breathing, pains, mass"
+Mouth cancer,"sore, loose_teeth, growth, lump, pain, ear_pain"
+Multiple myeloma,"symptoms, nausea, constipation, loss_of_appetite, mental_fogginess, confusion, fatigue, weight_loss, weakness, thirst"
+Nasopharyngeal carcinoma,"symptoms, lump, swollen, bleeding, saliva, numbness, headache, hearing_loss, nasal_stuffiness, sore, sore_throat"
+Neuroblastoma,"affected, symptoms, pain, lump, tender, diarrhea, consti, pation, heezing, shortness_of_breath, ooping_eyelids, pupils, eyeballs, bruises, back_pain, fever, losing_weight"
+Non-Hodgkin lymphoma,"swollen, swollen_lymph_nodes, pain, swelling, cough, trouble_breathing, chest_pain, tired, fever, night_sweats, weight_loss"
+Ovarian cancer,"symptoms, cancer_symptoms, swelling, weight_loss, discomfort, fatigue, pain, back_pain, consti, pation"
+Pancreatic cancer,"pain, loss_of_appetite, weight_loss, yellowing, ching, swelling, blood_clot, fatigue, weakness"
+Paraneoplastic syndromes of the nervous system,"trouble_walking, trouble_with_balance, loss_of_muscle_coordination, loss_of, weakness, trouble_swallowing, stu, ttering, memory_loss, thinking_impairment, vision_changes, trouble, seizures, hallucinations"
+Prostate cancer,"symptoms, leaking, pain, back_pain, tired, losing_weight, weakness"
+Rectal cancer,"symptoms, consti, pation, empty_completely, pain, abdominal_pain, weight_loss, weakness, fatigue"
+Retinoblastoma,"eye, redness, swelling, looking, vision_loss"
+Soft tissue sarcoma,"symptoms, lump, swelling"
+Squamous cell carcinoma of the skin,"nodule, sore, scar, open"
+Testicular cancer,"lump, swelling, aviness, ache, pain, discomfort, gement, tenderness, back_pain"
+Throat cancer,"changes, hoarseness, not, swallowing, pain, ear_pain, lump, sore, sore_throat, weight_loss"
+Thyroid cancer,"symptoms, lump, hoarseness, swallowing, swollen, swollen_lymph_nodes, pain"
+Vaginal cancer,"symptoms, bleeding, lump, mass, painful_urination, frequent_urination, constipation, pain"
+Vulvar cancer,"bump, sore, bleeding, ching, pain, tenderness, thick, ening"
+Wilms tumor,"symptoms, mass, swelling, pain, fever"
+Yeast infection (vaginal),"ching, irritation, redness, swelling, pain, soreness, shed, fluid"
+Boils and carbuncles,"sweat, friction"
+Sudden cardiac arrest,"collapse, breathing, loss_of_consciousness, symptoms, discomfort, shortness_of_breath, weakness, palpitations"
+Myocardial ischemia,"signs_or_symptoms, chest_tightness"
+Enlarged heart,[signs_or_symptoms]
+Dilated cardiomyopathy,[signs_or_symptoms]
+Hypertrophic cardiomyopathy,"chest_pain, shortness_of_breath"
+Achalasia,"symptoms, heartburn, pain, chest_pain, cough, weight_loss, vomiting"
+Heart disease,[]
+Carotid artery disease,"symptoms, numbness, weakness, trouble_speaking, speech, trouble_seeing, dizziness, headache"
+Childhood apraxia of speech,"speech_symptoms, leaving_out_sounds, consonant_distortion, vocabulary, word, symptoms, distortion, pause, gap_between, time"
+Congenital diaphragmatic hernia (CDH),"trouble_breathing, high_blood, damage"
+Median arcuate ligament syndrome (MALS),"pressure, symptoms, pain, abdominal_pain, weight_loss, diarrhea, nausea, vomiting"
+Barretts esophagus,"heartburn, reg, itation, pain, chest_pain"
+Swimmers itch,"rash, pimples, blisters"
+CSF leak (Cerebrospinal fluid leak),[]
+Stroke,"trouble_speaking, slur_words, to_understand_speech, numb, weakness, paralysis, droop, problems, blurred, blackened_vision, headache, vomiting, zziness, change_in_consciousness, trouble_walking, stumble, lose_balance, coordination"
+Earwax blockage,[]
+Incompetent cervix,"signs_or_symptoms, discomfort, spotting, pelvic_pressure, ache, cramps, bleeding"
+Cervical spondylosis,"symptoms, pain, stiffness, narrowing"
+Neck pain,"tightness, spasms, ability_to_move, headache"
+Cystic fibrosis,"symptoms, er_symptoms, ame, fertility, salt"
+Hip dysplasia,"longer, limp, flexible, complications, tear, pain, instability"
+Drug addiction (substance use disorder),"urges, other_thoughts, harm, withdrawal_symptoms"
+Costochondritis,[pain]
+Child abuse,"ashamed, confused, signs"
+Chlamydia trachomatis,"symptoms, painful_urination, bleeding, pain, red, irritated, sore, sore_throat, discharge"
+Primary sclerosing cholangitis,"symptoms, abnormalities, fatigue, ching, pain, abdominal_pain, to_feel_generally_well, fever, chills, night_sweats, enlarged, weight_loss"
+Huntingtons disease,"mental_health_conditions, symptoms"
+Gastroesophageal reflux disease (GERD),"heartburn, pain, chest_pain, lump, cough, inflammation"
+Addisons disease,"symptoms, discomfort, tired, zziness, fainting, low_blood_pressure, hypotension, sweating, upset, diarrhea, vomiting, pain, joint_pain, hair_loss, weight_loss, hunger, mental_health, depression, ritable_mood, salt_craving"
+Chronic exertional compartment syndrome,"pain, low_impact_activity, relief, symptoms"
+Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS),"symptoms, zziness, pain, joint_pain, unre, freshing, sleep, headache, sore, tender, ph_nodes, sensitive"
+Chronic kidney disease,"buildup, fluid, loss, kidney_function, nausea, vomiting, loss_of_appetite, fatigue, weakness, sleep_problems, swelling, fluid_builds_up, chest_pain, and_disease, specific, signs_and_symptoms"
+Hashimotos disease,[not_notice_signs_or_disease]
+COPD,"damage, catching, heezing, whistling_sounds, cough, mucus, tightness, aviness, chest_tightness, lack_of_energy, feeling, tired, losing_weight, swelling, symptoms, rba, cold, breathe, trouble_breathing, fever"
+Chronic sinusitis,"runny_nose, nasal_congestion, breathe, tenderness, swelling, sense_of_smell, pain, ear_pain, headache, aching, cough, sore, sore_throat, breath, fatigue, symptoms, cold, fever"
+Vulvodynia,"pain, irritation, rawness, soreness, aching, throbbing, swelling, infl, amed, swollen"
+Creutzfeldt-Jakob disease,"changes_in_mental, ability_to_think, reason, remember, speech_and_thinking"
+Depression (major depressive disorder),"symptoms, sadness, tear, emptiness, hopelessness, rita, bility, loss_of_interest, fatigue, appetite, weight_loss, cravings_for, weight_gain, anxiety, agitation, restlessness, worthlessness, decisions, pain, headache, back_pain, problems, miserable, unhappy"
+C. difficile infection,[]
+Valley fever,[]
+Cold urticaria,"symptoms, faint, drowning"
+Hypothermia,"shiver, shivering, warm_itself, cold_temperature, mum, bling, umsiness, lack_of_coordination, owsiness, confusion, memory_loss, loss_of_consciousness, cold, confused_thinking, self_awareness, risk_taking_behavior"
+Common cold,"cold_symptoms, run, stuffy, nasal_congestion, sore, scratchy, cough, neezing, unwell, body_ache, headache, fever"
+Ischemic colitis,"pain, tenderness, amp, urgency, diarrhea, nausea, complications, symptoms"
+Microscopic colitis,"dia, rrhea, amps, weight_loss, nausea, able_to_control, inc, inence, symptoms"
+Ulcerative colitis,"symptoms, dia, pus, bleeding, pain, amp, ing, able_to_pass, urgency, weight_loss, fatigue, fever, failure_to_grow, remission"
+Atelectasis,"hard_time_breathing, weak_breathing, heezing, cough"
+Pneumothorax,"pain, shortness_of_breath, chest_pain, collapsed"
+Complicated grief,"grief_symptoms, state, mourning, healing, signs_and, sorrow, pain, rum, ination, reminders, numbness, detachment, bitterness, feeling, no_meaning_or_purpose, trust_in, inability_to, guilt, self_blame"
+Hoarding disorder,"up_clutter, getting_rid_of_things, symptoms, private_behavior, utter, upset, avoiding, delaying_decisions, too, gan, ized, able_to, buildup, rash, distress, problems, safe, comforted"
+Binge-eating disorder,"overweight, upset_about, have_control, full, binges, depressed, ashamed, guilty, upset, binge_eating, to_function_in"
+Kleptomania,"kleptomania_symptoms, inability_to_resist, urges, anxiety"
+Genital warts,"swelling, ching, discomfort, weakened_immune_system"
+Hirschsprungs disease,"signs_and_symptoms, failure_to_have_a_bowel_movement, symptoms"
+Craniosynostosis,[change_in_the_shape_of_the_head]
+Heart failure,"symptoms, heart_failure_symptoms, shortness_of_breath, fatigue, weakness, swelling, irregular_heartbeat, to_exercise, heezing, cough, mucus, weight_gain, fluid_buildup, nausea, lack_of_appetite, concentrating, alertness, pain, chest_pain"
+Pink eye (conjunctivitis),"redness, chiness, gritty_feeling, discharge, opening, tearing"
+Functional neurologic disorder/conversion disorder,"signs, symptoms, signs_and_symptoms, affect_the_senses"
+Small vessel disease,"symptoms, signs_and"
+Chronic cough,"run, nasal_congestion, liquid, throat, sore, sore_throat, hoarseness, heezing, shortness_of_breath, heartburn, sour_taste, your_mouth"
+Coronavirus disease 2019 (COVID-19),"vid_19symptoms, shortness_of_breath, loss_of_taste, smell, tired, digestive_symptoms, upset, vomiting, loose, headache, ache, muscle_pain, fever, chill, cold, symptoms, run, sore, runny_nose, sore_throat, presymptomatic, damage, amed"
+Pubic lice (crabs),[ching]
+Muscle cramp,"cramps, sore"
+Menstrual cramps,[]
+Complex regional pain syndrome,"changes_in, hypersensitivity, cold, pale, skin_and_nail_changes, muscle_spasms, tightening, signs_and_symptoms"
+Undescended testicle,"not, seeing, feeling_a"
+Cutaneous T-cell lymphoma,"lump, break_open, thick, ened, rash"
+Peyronie disease,"plaque, tender, bend, problems, penile_symptoms, shorter, pain, erection, narrow, short, changes"
+Scoliosis,"change_in_posture, rotate, stick_out_farther_than"
+Self-injury/cutting,"bite_marks, wounds, burn"
+Common variable immunodeficiency,[symptoms]
+Cyclothymia (cyclothymic disorder),"depressive_symptoms, cyclothymia_symptoms, mood_shifts, disrupt, never_know_how_you_re_going_to_feel"
+Ganglion cyst,"joint_movement, pain, numbness, weakness"
+Kidney cysts,"symptoms, pain, fever, abdominal_pain"
+Ovarian cysts,"symptoms, pain, ache, full, pressure, aviness"
+Pancreatic cysts,[symptoms]
+Pilonidal cyst,"symptoms, swollen, painful, pit, pain, ame, pus, leaking"
+Spermatocele,[signs_or_symptoms]
+Epidermoid cysts,"ame, bump"
+Cytomegalovirus (CMV) infection,"symptoms, fatigue, sore, sore_throat, become_active, make_copies_of"
+Narcolepsy,"sleepiness, symptom, sleep, to_focus, function, alert, focused, fall, suddenly, fall_asleep, refreshed, sleepy_again, loss_of, urred_speech, weakness, emotions, laughter, excitement, fear, surprise, anger, loss_of_muscle_tone, symptoms, t_move_or_speak, paralysis, hallucinations, halluc, inations, fully_asleep, dreaming, m_sleep, falling, asleep"
+Ductal carcinoma in situ (DCIS),"symptoms, lump"
+Dry eyes,[]
+Color blindness,"problems, color_deficiency, inability_to_see_some_shades_of_red_and_green, green, yellow_deficient, insensitive_to_both_colors, defects"
+Gastroparesis,"vomiting, nausea, pain, full, weight_loss, symptoms"
+Delayed sleep phase,"fall, asleep, wake, fall_asleep, owsiness"
+Frontotemporal dementia,"symptoms, symptom_types, of_symptom_types"
+Lewy body dementia,"symptoms, visual_hallucinations, hallucinations, movement_symptoms, slowed_movement, rigid, tremor, shuffling_walk, sweating, digestion, loss_of_bladder_control, bowel_issues, consti, pation, changes_in_thinking, memory_loss, trouble_with_sleep, attention, ows, sor, gan, ized_speech, depression, apathy, lose_motivation"
+Vascular dementia,"symptoms, speed_of_thinking, problem_solving, memory_loss, changes, strokes, ministrokes"
+Dengue fever,"dengue_infection, headache, pain, joint_pain, nausea, vomiting, swollen, swollen_lymph_nodes, rash, recover, symptoms, damaged, leaky, ot_forming_cells, abdominal_pain, bleeding, vomit, fatigue, ritability, restlessness"
+Postpartum depression,[]
+Teen depression,[suicidal]
+Atopic dermatitis (eczema),"chiness, rash, swollen, crusting, thick, ened, darkening"
+Contact dermatitis,"reaction, rash, skin_bumps, oozing, crusting, tenderness"
+Neurodermatitis,"open, sores, bleed, amed, chin"
+Seborrheic dermatitis,"signs, symptoms, aking, crust, rash, chiness, fatigue"
+Dermatographia (Dermatographism),"ame, lts, swelling, ching, skin, symptoms"
+Athletes foot,"ame, listers"
+Retinal detachment,"symptoms, specks, squiggly_lines, flashes_of_light, blurred_vision, shadow"
+Neuromyelitis optica,"vision_changes, blurred_vision, loss_of_vision, vision_loss, able_to_see_color, pain, stiff, weakness, numbness, loss_of_feeling, tingling, hiccups, nausea, vomiting, confusion, seizures, coma, symptoms, pse, loss"
+Dermatofibrosarcoma protuberans,"lump, firm"
+Diabetes,"symptoms, losing_weight, ketones, breakdown, tired, weak, feeling, ritable, mood_changes, blurry_vision, sores"
+Gestational diabetes,[symptoms]
+Type 1 diabetes,"symptoms, hungry, losing_weight, feeling, ritable, mood_changes, tired, weak, blurry_vision"
+Type 1 diabetes in children,"thirst, frequent_urination, hunger, weight_loss, fatigue, ritability_or_behavior_changes, breath"
+Type 2 diabetes,"thirst, urination, hunger, weight_loss, fatigue, blurred_vision, sores, numbness, tingling"
+Type 2 diabetes in children,"symptoms, too, thirst, frequent_urination, hunger, fatigue, blurry_vision, weight, weight_loss"
+Antibiotic-associated diarrhea,[]
+Travelers diarrhea,"improve, loose, watery, stomach_cramps, nausea, vomiting, fever, pain"
+Dysphagia,"pain, being_able_to_swallow, ool, ing, hoarseness, heart, weight_loss, cough, gagging"
+Aortic dissection,[dissection_symptoms]
+Foot drop,[numb]
+Desmoplastic small round cell tumors,"swelling, pain, abdominal_pain, constipation"
+Deep vein thrombosis (DVT),[symptoms]
+Painful intercourse (dyspareunia),[]
+Indigestion,"fullness, able_to, pain, swelling, tightness, vomit, vomiting, burning"
+Persistent depressive disorder,"sadness, emptiness, feeling, loss, interest, fatigue, lack_of_energy, self, esteem, trouble_focusing_clearly, trouble_making_decisions, problems, impatient, angry, guilt, worries, loss_of_appetite, sleep_problems, hopelessness, rita"
+Cervical dystonia,"muscle_contractions, twist, twisting, abnormal, postures, jerking_motion, pain, neck_pain, headache"
+Swimmers ear,[swimmer_s_ear_symptoms]
+Ruptured eardrum (perforated eardrum),[signs]
+Precocious puberty,[]
+Bulimia nervosa,"bulimia_symptoms, weight, lose_weight, loss_of_control, t_stop, t_control_what_you, gain_weight, weight_loss, mood_swings, problems"
+Premature ventricular contractions (PVCs),[symptoms]
+Dyshidrosis,"filled, listers, list, itchy, listers_dry"
+Erectile dysfunction,[]
+Pulmonary edema,"ema_symptoms, swelling"
+Pulmonary embolism,"shortness_of_breath, trouble_catching_your_breath, activity, pain, chest_pain, to_take_a_deep_breath, fainting, pass_out, drops, irregular_heartbeat, lightheadedness, dizziness, sweating, fever, disco, lore"
+End-stage renal disease,"signs_or_symptoms, nausea, vomiting, loss_of_appetite, fatigue, weakness, fluid_builds_up, chest_pain, swelling, headache, muscle_twitches, cramps, and_symptoms"
+Uterine polyps,"bleeding, symptom_free"
+Goiter,"signs_or_symptoms, swelling, obstructs_breathing"
+Tennis elbow,"pain, weakness"
+Frontal lobe seizures,"recovery, responding_to, trouble_speaking, repetitive_movements"
+Parvovirus infection,"symptoms, issues"
+E. coli,"ill, diarr, amp, pain, tenderness, nausea"
+Hirsutism,[rilization]
+Acromegaly,"romegaly_symptoms, enlarged, enlarged_tongue, thick, swelling, change, vision, loss_of_side_vision, sweating, fatigue, headache, pain, joint_pain"
+Heavy menstrual bleeding,"passing_blood_clots, menstrual_flow, tired, fatigue, shortness_of_breath"
+Blepharitis,"blepharitis_signs, symptoms"
+Bells palsy,"weakness, facial_droop, trouble, closing_an_eye, ool, ing, pain, headache, loss_of_taste, tears, saliva"
+Flatfeet,"symptoms, pain, swelling"
+Tetralogy of Fallot,"fallot_symptoms, symptoms, shortness_of_breath, trouble_gaining_weight, tired, ritability, fainting"
+Familial Mediterranean fever,"feel, symptom, inflammation"
+Familial adenomatous polyposis,[polyps]
+Factitious disorder,"making, ill, hurting_themselves, symptoms, they_are, scars"
+Fuchs dystrophy,"symptoms, cloudy, of_clear_vision, changes_in_vision, better, blurred_vision, halos, pain, grittiness, listers"
+Cold sore,"tingling, ching, list, ers_form, listers, crusting, sores, oze, crust_over, rec, urrence, symptoms, fever, painful, sore_throat, headache, ache, muscle_pain, swollen, swollen_lymph_nodes, canker_sore"
+Familial hypercholesterolemia,[]
+Uterine fibroids,"symptoms, bleeding, pain, frequent_urination, constipation, back_pain"
+Interstitial lung disease,"shortness_of_breath, activity"
+Pulmonary fibrosis,"shortness_of_breath, fatigue, weight_loss, aching, widening, rounding, symptoms, ill"
+Arteriovenous fistula,"signs, symptoms, signs_and_symptoms, bleeding"
+Gas and gas pains,[]
+Eye floaters,"spots, settle, of_vision"
+Influenza (flu),"sore_throat, run, nasal_congestion, cold, worse, fever, cough, headache, ache, muscle_pain, tired, sweating, chill, fussy, ritable, sick, vomit, diarrhea, ear_pain, watery_eyes, light, hurts"
+H1N1 flu (swine flu),"aching, chills, sweats, cough, sore, sore_throat, run, stuffy, nasal_congestion, eyes, pain, body_ache, headache, fatigue, weakness, diarrhea, sick, flu_symptoms"
+Pericardial effusion,"rdial_effusion_signs, symptoms"
+Food poisoning,"upset, vomiting, diarrhea, bloody_stools, pain, cramps, abdominal_pain, fever, headache, symptoms, vision, loss_of_movement, tingling, numbness, weakness, changes_in"
+Broken foot,"pain, rest, swelling, uising, tenderness, trouble"
+Patent foramen ovale,[]
+Growth plate fractures,"pain, inability_to_move, warmth, swelling"
+Broken leg,"break, swelling, tenderness, uising, def, ormity, shortening, inability_to_walk"
+Stress fractures,"pain, tender, swelling"
+Broken nose,[]
+Broken ribs,"pain, pressure, bend, twist_of"
+Focal segmental glomerulosclerosis (FSGS),"weight_gain, fluid_buildup, foamy"
+Nail fungus,"thick, disco, lore, miss, pen"
+Pectus excavatum,"dip, com, press, pain, chest_pain, loss_of_endurance, shortness_of_breath, fatigue, fainting, dizziness"
+Cholecystitis,"pain, tenderness, nausea, vomiting, fever, symptoms"
+Dumping syndrome,"signs_and_symptoms, signs, early_and_late_signs_and_symptoms"
+Viral gastroenteritis (stomach flu),"signs_and_symptoms, dia, rrhea, diarrhea"
+Glioblastoma,"headache, nausea, vomiting, confusion, problems_with, memory_loss, personality_changes, ritability, vision, blurred, double_vision, loss_of_peripheral_vision, blurred_vision, vision_loss, difficulties, weakness, seizures"
+Gender dysphoria,"stereotypical_gender_behaviors, distress, feelings"
+Rubella,[symptoms]
+Gaucher disease,[symptoms]
+Celiac disease,"digestive_symptoms, diarrhea, fatigue, weight_loss, pain, abdominal_pain, nausea, vomiting, constipation, symptoms, soft, ening, cers, headache, numbness, tingling, joint_pain"
+Blood in urine (hematuria),"blood_cells, bleeding, blood_clots"
+Gingivitis,"swollen, puffy, tender_gums, breath"
+Periodontitis,"swollen, puffy, bleed, breath, loose_teeth, loss_of_teeth"
+Enlarged breasts in men (gynecomastia),"symptoms, swollen, tender"
+Helicobacter pylori (H. pylori) infection,"symptoms, swelling, tic_ulcer"
+Trichotillomania (hair-pulling disorder),"of_tension, pleasure, relief, loss, shortened_hair, thinned, bald_areas, distress, tension, pulled, feelings, fatigue, frustration, symptoms"
+Black hairy tongue,"breath, gag, ging, tickling, burning_feeling"
+Bad breath,"worry_too_much_about_their_breath, mouth_odor, don_t_know_it"
+Broken hand,[]
+Hepatitis A,"symptoms, fatigue, weakness, nausea, vomiting, diarrhea, pain, abdominal_pain, loss_of_appetite, fever, joint_pain, yellowing, whites_of, eyes, ching"
+Hepatitis B,"pain, fever, joint_pain, loss_of_appetite, upset, vomiting, weakness, fatigue, und, ice, yellowing"
+Hepatocellular carcinoma,"symptoms, cancer_symptoms, cirr, hosis_symptoms, losing_weight, loss_of_appetite, pain, abdominal_pain, growth, yellowing"
+Hepatitis C,"symptoms, undice, fatigue, nausea, fever, ache, muscle_pain, yellow, yellowing, chy, fluid_buildup, swelling, weight_loss, owsiness"
+Coma,"closed_eyes, pupils, not_responding_to_light, response"
+Chronic daily headaches,"migraine, continua"
+Exercise headaches,[]
+Migraine,[]
+Cough headaches,"pain, migraine"
+Sex headaches,[]
+Sinus headaches,[]
+Spinal headaches,"symptoms, pain, zziness, hearing_loss, vision, nausea, vomiting, stiffness, neck_pain, seizures"
+Tension headache,"pain, tightness, pressure, tenderness"
+Thunderclap headaches,"pain, nausea, vomiting, altered_mental_state, fever, seizures"
+Illness anxiety disorder,"signs, signs_and_symptoms, symptoms, body_sensations, worrying, distress"
+Congenital heart disease in adults,"symptoms, shortness_of_breath, tired, swelling, fluid"
+Plantar fasciitis,[pain]
+Liver hemangioma,[signs_or]
+Intracranial hematoma,"symptoms, headache, vomiting, owsiness, loss_of_consciousness, zziness, confusion, loss_of_movement, sleepy, sluggish, seizures"
+Autoimmune hepatitis,"symptoms, fatigue, discomfort, yellowing, enlarged, rash, pain, joint_pain, loss"
+Toxic hepatitis,"symptoms, yellowing, whites, ching, pain, abdominal_pain, fatigue, loss_of_appetite, nausea, vomiting, rash, fever, weight_loss"
+Wilsons disease,"symptoms, fatigue, loss_of_appetite, yellowing, rings, fluid_buildup, mood_changes, personality_changes, hard_time, uncontrolled_movements, stiffness"
+Enlarged liver,[symptoms]
+Hemochromatosis,"symptoms, pain, joint_pain, fatigue, weakness, loss, impotence, memory_fog"
+Charcot-Marie-Tooth disease,[symptoms]
+Lynch syndrome,[]
+Hiatal hernia,"symptoms, heartburn, trouble_swallowing, pain, abdominal_pain, shortness_of_breath, vomiting, bleeding"
+Inguinal hernia,[]
+Umbilical hernia,"swelling, bulge, cough, strain, discomfort"
+Shingles,"symptoms, pain, rash, listers"
+Ramsay Hunt syndrome,[rash]
+Genital herpes,"symptoms, pain, itching, skin_bumps, listers, ulcers, blisters_rupture, oze, bleed, scabs, painful_urination, flu_like_symptoms, fever, headache, body_ache, swollen, swollen_lymph_nodes"
+Secondary hypertension,[]
+Priapism,[symptoms]
+Chronic hives,"chiness, symptoms, recur"
+Laryngitis,"laryngitis_symptoms, laryngitis_signs, symptoms"
+Stye (sty),"cha, blockage"
+Horner syndrome,[]
+HPV infection,"warts, skin_bumps, war, discomfort, pain, tender"
+Kyphosis,"symptoms, curvature, pain, stiffness, back_pain"
+Progeria,"below_average_height, weight, weight_gain, of_fat, thin_lips, don_t_close, hair, pitched, harden, tightening_of_skin, hearing_loss, loss_of_fat, loss_of_muscle, progression_of_puberty"
+High cholesterol,[symptoms]
+Cushing syndrome,[]
+Farsightedness,"blurry, uint, burning_eyes, aching, discomfort, headache"
+Compulsive sexual behavior,"driven, release, guilt, regret, problems"
+High blood pressure (hypertension),[symptoms]
+Preeclampsia,"protein, damage, symptoms, weight_gain, swelling"
+Pulmonary hypertension,"symptoms, shortness_of_breath, pain, chest_tightness, zziness, fainting, palpitations, fatigue, swelling"
+Low sex drive in women,"sad, of_sexual_activity, fantasies"
+Diabetic hypoglycemia,[symptoms]
+Dehydration,[thirst]
+Low blood pressure (hypotension),"symptoms, vision, dizzy, lightheaded_feelings, fainting, fatigue, trouble_concentrating, upset, drops, feel, faint, allergic_reactions"
+Inflammatory bowel disease (IBD),"symptoms, remission, diarrhea, pain, amp, ing, loss_of_appetite, losing_weight, tired"
+Irritable bowel syndrome,"present, amp, blo, evacuation, or_mucus"
+Pseudotumor cerebri (idiopathic intracranial hypertension),"rebri_signs, symptoms"
+Immune thrombocytopenia (ITP),"symptoms, rash, bleeding"
+Toe walking in children,[]
+Henoch-Schonlein purpura,[]
+Prediabetes,"signs_or_symptoms, darkened, symptoms, thirst, frequent_urination, hunger, fatigue, blurred_vision, numbness, tingling, sores, weight_loss"
+Inherited metabolic disorders,"hyper, cholesterolemia, leukodystrophy, stroke_like_episodes, phenylketonuria"
+Hemangioma,"disco, lored"
+Female infertility,"inability_to_get_pregnant, vulating, signs_or_symptoms"
+Male infertility,"signs_or_symptoms, dilated_veins, blocks_the_passage_of_sperm, signs_and_symptoms, ejaculation, small, pain, swelling, lump, inability_to_smell, chromosomal, hormonal_abnormality"
+Pancreatitis,"symptoms, pain, tenderness, fever, upset, vomiting, losing_weight, smelly"
+Pericarditis,"pain, chest_pain, cough, fatigue, weakness, sick, swelling, fever, palpit, ations, shortness_of_breath, symptoms"
+Metabolic syndrome,"high, thirstier, tired, blurred_vision"
+Claudication,"pain, lack_of, rest, muscle_pain"
+Whipples disease,[digestive_signs_and_symptoms]
+Cholestasis of pregnancy,"ching, rash, chy, itchy, bother, t_sleep, chiness, yellowing, nausea, loss_of_appetite, foul_smelling"
+Intestinal ischemia,[symptoms]
+Pancreatic neuroendocrine tumors,"symptoms, heartburn, weakness, fatigue, indigestion, diarrhea, weight_loss, rash, constipation, pain, yellowing, whites_of, zziness, blurred_vision, headache, thirst, hunger"
+Patellar tendinitis,[pain]
+Actinic keratosis,[]
+Seborrheic keratosis,[]
+Diabetic ketoacidosis,[symptoms]
+Mononucleosis,"symptoms_appear, symptoms, fever, sore, sore_throat, enlarged, swollen"
+Hilar cholangiocarcinoma,"symptoms, cancer, yellowing, ching, pain, abdominal_pain, fatigue, weight_loss"
+Keratosis pilaris,"skin_bumps, dry_skin, flesh"
+Lactose intolerance,[]
+Lobular carcinoma in situ (LCIS),[signs_or_symptoms]
+Legionnaires disease,"chill, headache, ache, muscle_pain, fever, symptoms"
+Age spots (liver spots),[sunburns]
+Body lice,"crust, bite_marks"
+Oral lichen planus,[]
+Listeria infection,"rms, symptoms"
+Acute liver failure,"yellowing, pain, swollen, nausea, vomiting, sorientation, confusion, sleepiness, tremors"
+Morphea,"scars, darkened, disco, lored, recur"
+Tetanus,"signs, symptoms, spasms, movable, tension, rigidity, swallowing, rigid, muscle_rigidity, breathing_difficulties, and_symptoms, fever, sweating"
+Hypoglycemia,"oglycemia_signs, symptoms, pale, sha, kiness, sweating, headache, hunger, nausea, palpitations, fatigue, ritability, anxiety, difficulty_concentrating, zziness, lightheadedness, tingling, numbness, inability_to, loss_of_coordination, blurry_vision, tunnel_vision, asleep, unresponsiveness, seizures"
+Thrombocytopenia,[bleeding]
+Male hypogonadism,[]
+Swollen lymph nodes,"swell, swelling, tender, painful"
+Waldenstrom macroglobulinemia,"symptoms, fatigue, fever, weight_loss, night_sweats, numbness, swollen, swollen_lymph_nodes, pain, fullness, enlarged, bleeding, headache, shortness_of_breath, changes_in_vision, confusion"
+Undifferentiated pleomorphic sarcoma,"symptoms, signs_and_symptoms, lump, swelling, tingling, numbness, loss_of_appetite, consti, pation, fever, weight_loss"
+Hammertoe and mallet toe,"bend, pain, trouble_moving, stiffness, swelling, growth_of_corns, calluses"
+Bipolar disorder,"manic, mania, break_from_reality, ypomanic_episode, manic_episode, hypomania_symptoms, depressive_symptoms, depression, symptoms, distress, depressed"
+Nonalcoholic fatty liver disease,"symptoms, fatigue, feeling_well, mala, pain, discomfort, chy, shortness_of_breath, swelling, blood_vessels, enlarged, yellowing, und, ice"
+Breast pain,[a_regular_pattern]
+Muscular dystrophy,"weakness, symptoms"
+Myelodysplastic syndromes,"signs_and_symptoms, fatigue, shortness_of_breath, pale"
+Golfers elbow,"pain, tenderness, stiffness, hurt, weakness, numbness, tingling"
+Shin splints,"soreness, pain, swelling, stress_reaction"
+"Multiple endocrine neoplasia, type 2 (MEN 2)","tumor, thin, symptoms, lump, trouble_breathing, swallowing, hoarseness, diarrhea, pain, joint_pain, constipation, fatigue, stones, anxiety, headache, pressing"
+Torn meniscus,"pain, swelling, tear"
+MRSA infection,"skin_bumps, pimples, bites"
+Myxofibrosarcoma,[lump]
+Myasthenia gravis,"weakness, symptoms"
+Monoclonal gammopathy of undetermined significance (MGUS),"symptoms, rash, numbness, tingling"
+Heat rash,[rubs]
+Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD),"vision_loss, pain, headache, sensory_loss, weakness, unsteady_walk, confusion, seizures, fever"
+Multiple sclerosis,"numbness, tingling, electric_shock, trouble_with_walking, not_being_able_to_walk_at_all, weakness, loss, vision_loss, pain, blurry_vision, zziness, false_sense, fatigue, lapse"
+Multiple system atrophy,[symptoms]
+Kawasaki disease,"fever, symptoms, rash, enlarged, eyes, swollen, symptom, pain, diarrhea, fussiness, joint_pain, vomiting"
+"Multiple endocrine neoplasia, type 1 (MEN 1)","fatigue, pain, stones, abdominal_pain, weakness, depression, diarrhea, release"
+Heart attack,"symptoms, pain, heart_attacks, warning_signs, pressure, rest, chest_pain"
+Nearsightedness,"nearsightedness_symptoms, blurry_vision, uint, headache, difficulty_seeing_things, not_be_aware_of_distant_objects, blinking, difficulty_reading"
+Postherpetic neuralgia,"pain, rash, aching, able_to_stand_light_touch, ching, loss_of_feeling, itchy_feeling, numbness"
+Trigeminal neuralgia,"symptoms, pain, shock, spasms, affected"
+Schwannomatosis,[]
+Vasovagal syncope,"faint, lightheadedness, tunnel, upset, sweat, blurred_vision, fainting, jerky_movements, dil, ated_pupils, recovery"
+Neurofibromatosis type 1,"cafe_au_lait, spots, freck, ling, freckling, freckles, skin_bumps, nodules, vision, disfigurement, bowed_lower, tumor, trouble_with, short_stature, below_average_in_height"
+Malignant peripheral nerve sheath tumors,"symptoms, pain, weakness, lump"
+Acoustic neuroma,"symptoms, hearing_loss, loss_of_balance, feeling_steady, zziness, numbness, weakness, loss_of_muscle_movement, com, press, threatening"
+Morton neuroma,"pain, pins_and_needles, numbness, clicking_sensation"
+Autonomic neuropathy,[damaged]
+Diabetic neuropathy,"affected, symptoms, nerve_damage"
+Peripheral neuropathy,"symptoms, numb, tingling, pain, sensitivity_to_touch, coordination, falling, weakness, feeling, inability_to_move, heat_intolerance, sweating, not_being_able_to_sweat, zziness, lightheadedness"
+Moles,"hormonal_changes, pigment_forming, nigra, lesions"
+Sleep terrors (night terrors),"nightmares, nightmare, wakes_up, asleep, dream, scared, eyed, racing, flushed_face, enlarged_pupils, wake_up, confused, awakened, comforted"
+Bed-wetting,[]
+Hearing loss,"ffling_of_speech, sounds, background_noise"
+Functional dyspepsia,"pain, burning, belching, nausea, fullness, abdominal_pain"
+Overactive bladder,"urge_to, lose_urine, inc, inence"
+Childhood obesity,"overweight, over, weight_status, obese_status"
+Pediatric obstructive sleep apnea,"pauses_in_breathing, restless_sleep, cough, choking, mouth_breathing, sweating, nore, disturbed_sleep, headache, trouble_breathing, trouble_learning, weight_gain, sleepy, fall, asleep"
+Obsessive-compulsive disorder (OCD),"obsessions, compulsions, obsession_symptoms, compulsion_symptoms, obsessions_and"
+Albinism,[]
+Oppositional defiant disorder (ODD),"oppositional_behavior, defiant_behaviors, angry, rita, ble, hurtful, revengeful_behavior, ble_mood, loses_temper, touchy, annoyed_by, res, ent, ful, ative, defiant_behavior, hurt, revengeful, hateful, upset, vin, dictive_behavior, symptoms"
+Jaw tumors and cysts,"abnormal, growth, mass_of, pain, recur, invade, eruption"
+Ovarian hyperstimulation syndrome,[symptoms]
+Esthesioneuroblastoma,"symptoms, the_sense_of_smell, breathing, shortness_of_breath, loss_of_vision, pain, headache, ear_pain"
+Osteosarcoma,"symptoms, pain, joint_pain, swelling"
+Bone spurs,"symptoms, growths, pain, loss_of_motion, weakness, numbness, of_motion"
+Ear infection (middle ear),[]
+Hyperthyroidism (overactive thyroid),"losing_weight, palpitations, irregular_heartbeat, pounding, hunger, nervous, anxiety, ritability, tremor, trembling, sweating, enlarged, swelling, fatigue, weakness, sleep_problems, thin, symptoms, weak, tired, weight_loss"
+Pulmonary atresia with intact ventricular septum,"fast_breathing, shortness_of_breath, fatigue"
+Peripheral artery disease (PAD),"pain, amp, ing, muscle_pain, rest, aching, amping, cold, numbness, weakness, pulse, sore, hair_loss, hair_growth"
+Popliteal artery entrapment,"pain, amping, symptoms, cold_feet, tingling, burning, numbness, heavy, feeling, swelling"
+Back pain,[muscle_ache]
+Chest pain,[]
+Knee pain,"swelling, stiffness, red, warmth, weakness, instability, popping, crunching_noises, inability_to_fully_straighten"
+Wrist pain,"toothache, feeling, tingling, symptoms"
+Cerebral palsy,[symptoms]
+Partial anomalous pulmonary venous return,"trouble_breathing, fatigue, symptoms"
+Pseudobulbar affect,"con, trollable, outburst, crying, laughing, emotional_state, tears, pba, emotional_response, uncontrollably, sad, depression"
+Polycystic ovary syndrome (PCOS),"symptoms, excess, baldness, pcossign"
+Patent ductus arteriosus (PDA),"symptoms, fast_breathing, out_of_breath"
+Head lice,[]
+Chronic pelvic pain,"aching, pains, amping, pressure, aviness, bowel_movement, upset, consti, pation, diarrhea"
+Uterine prolapse,"symptoms, aviness, pulling, a_bowel_movement, bowel_movement, feeling, rubbing, pressure, discomfort, loose"
+Chilblains,"chy, sores, list, ering, swelling, pain, stinging"
+Antisocial personality disorder,"respectful_of, sense_of_superiority, opinionated, guilt, destruction, violation, symptoms, behavior"
+Borderline personality disorder,"symptoms, yourself, bad, paranoia, loss_of_contact_with, mood_swings, rita, shame, emptiness"
+Narcissistic personality disorder,"rea, of_self_importance, achievements, inability, unwillingness_to_recognize_the_needs_and_feelings_of, trouble, impatient, angry, slighted, rage, difficulty_managing, depressed, moody"
+Schizoid personality disorder,"desire_for, emotions, react, humor, interested_in_others, cold_toward, criticism, symptoms, well"
+Schizotypal personality disorder,"symptoms, flat_emotions, suspicious, paranoid_thoughts, doubts_about_the, illusions, ramble, do_well, socially_out_of_step_with"
+Whooping cough,"symptoms, don_t_make_the, whooping_sound"
+Absence seizure,"lapse_in_attention, headache, owsiness, seizures, eyelid_flutters, chewing_motions, missed, trouble_paying_attention, day, dreaming"
+Sore throat,[]
+Thrombophlebitis,"pain, redness, swelling"
+Pelvic inflammatory disease (PID),[any_signs_or_symptoms]
+Hemorrhoids,[]
+Sacral dimple,"ind, entation, pit"
+Pituitary tumors,"symptoms, hormone_imbalance"
+Hypopituitarism,[symptoms]
+Tinea versicolor,[versicolor_signs]
+Polycystic kidney disease,"symptoms, pain, back_pain, fullness, size, enlarged, headache, stones"
+Phenylketonuria (PKU),"symptoms, must, system_problems, seizures, rash, melanin, hyperactivity"
+Pleurisy,"pain, cough, neeze, chest_pain, shortness_of_breath, breathing, fever, pyema, fluid_builds_up, usion, fluid, pressure, collapses, pus"
+Primary lateral sclerosis (PLS),"weakness, symptoms, stiff, spasms, sticity, clumsy, trouble_with_balance, hand, umsiness, hoarse, slur, red_speech, ool, ing, trouble, chewing, swallowing, shifts_in_emotions, breathing_problems, problems"
+Colon polyps,"symptoms, consti, pation, dia, hea, in_bow, streaks, change_in_color, anemia, bleeding, fatigue, shortness_of_breath, pain, amp, hem, orrhoids, tears"
+Nasal polyps,"irritation, nasal_congestion, being_able_to_smell, not_being_able_to_taste, pain, headache, pressure"
+Stomach polyps,"symptoms, sores"
+Baker cyst,"swelling, pain, stiffness, inability_to_fully_flex, active"
+Dressler syndrome,"pain, chest_pain, fever, shortness_of_breath"
+Chemo brain,"changes_in_memory, trouble, issues, trouble_finding_the, new, mental_fog, attention_span"
+Persistent post-concussive symptoms (Post-concussion syndrome),"headache, zziness, fatigue, ritability, anxiety, depression, trouble, falling, too_much, blurry_vision, noise, light_sensitivity, nausea, vomiting, pain, neck_pain, migraines"
+Posterior vaginal prolapse (rectocele),"symptoms, bulge, trouble_having_a_bowel_movement, pressure, fullness, emptied, el_movement, embarrassed, looseness"
+Orthostatic hypotension (postural hypotension),"lightheadedness, zziness, hypotension_signs"
+Prader-Willi syndrome,[]
+Wolff-Parkinson-White (WPW) syndrome,"palpitations, irregular_heartbeat, supr, aventricular, tachycardia, pain, chest_pain, shortness_of_breath, zziness, lightheadedness, fainting, fatigue, anxiety"
+Primary ovarian insufficiency,"missed, hot_flashes, night_sweats, dryness, depression, anxiety, trouble_with_focus, sexual_desire"
+Premenstrual syndrome (PMS),[]
+Bedsores (pressure ulcers),"swelling, sore_areas, damage"
+Primary biliary cholangitis,"symptoms, fatigue, chy, yellowing, dry_eyes, mouth, pain, swelling, joint_pain, swollen, buildup_of, fluid, darkening, diarrhea, weight_loss"
+Polycythemia vera,"symptoms, fatigue, blurred_vision"
+Anal itching,"soreness, irritation"
+Itchy skin (pruritus),"changes_on_the_skin, ame, scratch_marks, spots, listers, chiness, scratch"
+Post-traumatic stress disorder (PTSD),"symptoms, well, and_emotional_reactions"
+Bags under eyes,"swelling, ggy, loose_skin"
+Post-vasectomy pain syndrome,"discomfort, tenderness, pressure, ache, swelling"
+Kidney infection,"fever, chills, burning_feeling, pain, urge, nausea, vomiting, pus, cloudy"
+REM sleep behavior disorder,"paralysis, dreams, able_to_recall_the_dream, awaken"
+Tachycardia,"symptoms, heartbeat, palpitations, flop, ping, pain, chest_pain, fainting, lightheadedness, shortness_of_breath"
+Poison ivy rash,"redness, ching, swelling, listers, shortness_of_breath"
+Dyslexia,[]
+Medication overuse headaches,"pain, symptoms, nausea, restlessness, trouble_concentrating, ritability"
+Proctitis,"signs, symptoms"
+Solitary rectal ulcer syndrome,[symptoms]
+Bile reflux,[]
+Vesicoureteral reflux,"symptoms, urge_to, cloudy_urine, fever, pain, hunger, fussiness, consti, pation, loss_of_control, inc, inence, swelling"
+Mitral valve regurgitation,"symptoms, fatigue, irregular_heartbeat, shortness_of_breath, palpitations, swollen_feet"
+Renal artery stenosis,"symptoms, high, and_symptoms, oshi, fluid_buildup, swelling"
+Kidney stones,"symptoms, swell, spa, pain, burning_feeling, foul_smelling, upset, vomiting, fever, chill"
+Diabetic retinopathy,[symptoms]
+Nonallergic rhinitis,"symptoms, chy, allergies, fever"
+Tinnitus,"ringing, no_external_sound_is_present, phantom_noises, concentrate, oshi"
+Restless legs syndrome,"urge_to_move_the_legs, sensations, feeling, symptoms, itching, limb_movement_of_sleep, twitch, kick, unpleasant_feelings, aching, ching, rls, muscle_cramp, numbness, desire_to"
+Intermittent explosive disorder,"impulsive_attacks, angry_outbursts, verbal_outbursts, physical_attacks, rita, impulsive, angry, rage, ritability, tension, energy, racing_thoughts, shaking, palpitations, tightness, chest_tightness, behavioral_outburst, happen, a_result, outburst, temper_tantrums, relief, fatigue, embarrassed"
+Respiratory syncytial virus (RSV),"cold_like_signs, symptoms"
+Measles,"asles_symptoms, white, spots, symptoms, rash, skin_bumps"
+Patellofemoral pain syndrome,[]
+Herniated disk,"pain, neeze, numbness, tingling, weakness, weaken, stumble, symptoms"
+Seasonal affective disorder (SAD),[symptoms]
+Salmonella infection,"diarrhea, habits"
+Small intestinal bacterial overgrowth (SIBO),[]
+Spontaneous coronary artery dissection (SCAD),"pain, pressure, chest_pain, shortness_of_breath, sweating, fatigue, upset, fluttery_feeling, palpitations, dizzy"
+Scarlet fever,"rash, redness, peel"
+Spinal cord injury,"control, damaged, complete, lost, completeness, ability_to_control_movement, feeling, control_of_movement, loss_of_feeling, loss_of_movement, loss, change_in_sensation, cold, bow, spasms, pain, stinging_sensation, trouble_breathing, cough, secretions"
+Scleroderma,[]
+Brain metastases,"vomiting, nausea, memory_problems, seizures, weakness, numbness, vision_changes, difficulty_speaking, loss_of_balance"
+Epilepsy,"seizure_symptoms, seizure, seizures, confusion, spell, stiff_muscles, trolla, jerking_movements, loss_of_consciousness, psychological_symptoms, fear, anxiety, deja_vu, changes_in_their_behavior"
+Febrile seizure,"shakes, loses_consciousness, stiff, twitch, seizures, fever, ill"
+Tonic-clonic (grand mal) seizure,"seizures, groan, stiff, fall, loss_of_consciousness, jerk, flex, relax, con, vulsions, loss, responding, conscious, vuls, ions, confusion, sor, iented, fatigue, sleepiness, headache"
+Temporal lobe seizure,"seizures, auras, aura, loss_of_consciousness, fear, joy, feeling, not_being_aware_of_the, confused, trouble_speaking_for, sleepy, mal_seizure"
+Ventricular septal defect (VSD),[symptoms]
+Severe acute respiratory syndrome (SARS),"flu, dry, cough, shortness_of_breath"
+Female sexual dysfunction,"symptoms, aroused, orgasm, arousal, pain"
+Dislocated shoulder,"symptoms, def, swelling, uising, pain, inability_to_move_the, numb, weakness, tingling"
+Hantavirus pulmonary syndrome,"fluid_build_up, signs_and_symptoms"
+Stevens-Johnson syndrome,[rash]
+Melanoma,[growth]
+Heart palpitations,[]
+Central sleep apnea,"not_breathing, sudden_awakening, shortness_of_breath, trouble_focusing, headache, blocked, noring"
+Obstructive sleep apnea,"sleepiness, stopped_breathing, gasping, choking, dry_mouth, sore, sore_throat, headache, trouble_focusing, depression, upset"
+Insomnia,"omnia_symptoms, time, falling_asleep, tired, sleepy, cranky, depressed, anxious, errors, worries_about"
+Bradycardia,"symptoms, pain, chest_pain, confusion, memory_problems, zziness, lightheadedness, tired, fainting, shortness_of_breath"
+Small bowel prolapse (enterocele),"signs_or_symptoms, pulling_sensation, eases, pressure, pain, back_pain, bulge, discomfort"
+Sleepwalking,"open_their_eyes, glazed_glassy_eyed_expression, wake_up, confused, disturbed_sleep, sleep_terror, screaming, waving_of_arms, violent"
+Enlarged spleen (splenomegaly),"pain, fullness, pressing"
+Metastatic prostate cancer,"symptoms, tired, pain, losing_weight, nausea, vomiting"
+Stuttering,"symptoms, time, problems, tension, tightness, movement, anxiety_about, not_being_able_to_communicate_well_with, trembling, tics, tightening_of_fists, tired, hurried, pressured, speak"
+Sexually transmitted diseases (STDs),"symptoms, sores, skin_bumps, painful_urination, bleeding, pain, swollen, swollen_lymph_nodes, abdominal_pain, fever, rash, sti"
+Progressive supranuclear palsy,"loss_of_balance, fall_backward, inability_to_aim_your_eyes_properly, able_to_look_downward, blurring, double_vision, able_to_focus_the_eyes, sinterested, eye_contact, symptoms, stiff, awkward_movements, gagging, choking, trouble_with_sleep, loss_of_interest, depression, anxiety, rigid, zziness"
+Trigger finger,"stiff, tenderness, bump, involved"
+Aortic valve stenosis,"symptoms, pain, tightness, chest_pain, faint, dizzy, fainting, shortness_of, palpitations, enough, gaining_enough_weight, tired, shortness_of_breath, swollen"
+Mitral valve stenosis,"shortness_of, swollen_feet, skipping, zziness, fainting, fluid_buildup, discomfort, pain, chest_pain, cough, symptoms"
+Pulmonary valve stenosis,"symptoms, blocked"
+Pyloric stenosis,"vomiting, vomit, hunger, stomach_contractions, wave, ripples, trying_to, lack_of_energy, dry_mouth, crying, constipated, weight_loss, gain_weight, lose_weight"
+Spinal stenosis,[symptoms]
+Bee sting,"bee_sting_symptoms, pain, swelling, allergic_reaction, reaction, flushing, feel, sick, dia, fever, lightheadedness"
+Jellyfish stings,"pain, lts, tracks, chiness, swelling, nausea, vomiting, abdominal_pain, headache, spasms, muscle_pain, faint, zziness, confusion, shortness_of_breath, reactions, affected"
+Scorpion sting,"numbness, tingling, swelling, warmth, hard_time_breathing, rash, ool, sweating, nausea, vomiting, restless, allergic_reactions, life_threatening_condition, anaphylaxis, trouble_breathing"
+Encopresis,[]
+Residual limb pain,"symptoms, prick, ling"
+Infertility,"symptoms, menstrual_periods"
+Suicide and suicidal thoughts,"emotionally_high, discouraged, feeling, trapped, hopeless, won, t_be, personality_changes, anxious, warning_signs, feelings"
+Polymorphous light eruption,[rash]
+Supraventricular tachycardia,"palpitations, pounding, fluttering_feelings, pain, chest_pain, fainting, lightheadedness, dizziness, shortness_of_breath, sweating, weakness, fatigue, symptoms, vague, change_in_skin_color, pulse"
+Edema,"swelling, puff, aviness"
+Lupus,[symptoms]
+Total anomalous pulmonary venous return (TAPVR),"weak_pulse, symptoms"
+Tuberculosis,"germs, symptoms, flu, tb_germs"
+Traumatic brain injury,"signs, symptoms"
+Teeth grinding (bruxism),"pain, sensitivity, tired, tight, locked_jaw, open, close, soreness, headache, sleep_problems, symptoms, clenching_your_teeth"
+TMJ disorders,"pain, tenderness, hard_time, hard_to_open, close_your_mouth, headache, neck_pain, clicking_sound, ating_sensation, open_your_mouth, limitation_of_movement"
+Achilles tendinitis,"pain, ache, burning, soreness, activity"
+De Quervain tenosynovitis,"pain, swelling"
+Retractile testicle,[ed_testicle]
+Buerger disease,"tingling, numbness, pain, open, sore, clot"
+Transient ischemic attack (TIA),"chemic_attacks, symptoms, weakness, numbness, paralysis, speech, trouble_understanding_others, zziness, loss_of_balance, coordination"
+Ringworm (scalp),[]
+Ringworm (body),[]
+Jock itch,"rash, chiness, aly"
+Cavities and tooth decay,"symptoms, toothache, pain, holes"
+Testicular torsion,"wake_up, pain"
+TEN,"pain, rash, listers, peeling, swelling, crust"
+Transposition of the great arteries,"palpitations, lack_of_appetite, weight_gain, symptoms, changes, oxygen_rich, flows"
+Down syndrome,"healthy, and_body, feet, shorter"
+Triple X syndrome,"symptoms, taller_than_average_height, feature"
+Salivary gland tumors,"lump, swelling, weakness, numbness, pain, trouble_opening_the_mouth, trouble_swallowing"
+Peptic ulcer,"symptoms, pain, abdominal_pain, fullness, heartburn, nausea, bleeding, dizzy, fainting"
+Ulnar wrist pain,[loss_of_strength]
+Hypothyroidism (underactive thyroid),"fatigue, weight_gain, symptoms, cold, constipation, dry, puffy_face, weakness, muscle, tenderness, stiffness, muscle_pain, thin, ning_hair, depression"
+Double uterus,"symptoms, miscarriages"
+Urinary tract infection (UTI),"symptoms, signs_of_blood"
+Heart valve disease,"symptoms, shortness_of_breath, fatigue, pain, chest_pain, zziness, swelling, fainting, irregular_heartbeat"
+Chickenpox,"rash, fever, loss_of_appetite, headache, fatigue, unwell, crust, listers, abs, crusted_over"
+Esophageal varices,"symptoms, bleed, vomiting, tar, bloody, lightheadedness, loss_of_consciousness, fluid_buildup"
+Smallpox,"sick, flu_like_symptoms, fever, ache, muscle_pain, headache, fatigue, pain, back_pain, listers, pus, sore, scabs, scars, rash, scabs_fall_off"
+DiGeorge syndrome (22q11.2 deletion syndrome),"blu, ish, wide_set_eyes, eyes, enlarged, crying, facies, don_t_develop_fully, droop, gap, eft, failure_to_gain_weight, problems, hearing_loss, symptoms, eft_palate"
+Ventricular fibrillation,"collapse, loss_of_consciousness"
+Vocal cord paralysis,"loss_of_control, hard_to_speak, with_breathing, swallowing, breathy_quality, hoarseness, noisy, shortness_of_breath, loss_of, choking, cough, take_several_breaths, inability_to_speak_loudly, loss, a_gag_reflex, throat_clearing"
+Common warts,"rough, clotted_blood_vessels"
+Plantar warts,"t_signs, growths, growth, ridges, pain, tenderness"
+Swollen knee,[]
+Granulomatosis with polyangiitis,"general_symptoms, fever, fatigue, weight_loss, muscle_ache, pain, muscle_pain, stiffness"
+Pediatric white blood cell disorders,[]
+Impacted wisdom teeth,"symptoms, damages, swollen, pain, breath, unpleasant_taste, hard_time_opening_your_mouth"
+Wrinkles,[creases]
+Broken wrist,"pain, swelling, tenderness, uising, bent"
+Dry skin,"tightness, chiness, aking, cracks, bleed"
+Dry mouth,"dryness, stickiness, breath, sore, hoarseness, sore_throat, changed_sense_of_taste, hard_time_digesting_food"
+Plague,[]
